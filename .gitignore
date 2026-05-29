@@ -1,2 +1,9 @@
-.vs/
-out/
+/out
+bin/
+build/
+
+/.vs
+.idea/
+
+settings/
+saves/
